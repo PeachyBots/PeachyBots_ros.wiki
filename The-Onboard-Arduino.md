@@ -23,22 +23,22 @@ The motor controller is connected like this:
 
 ## They ship connected to the following pins
 ### Left Wheel Header
-1 - Green  = D15
-2 - Blue   = D16
-3 - No Connection
-4 - Yellow = D19
-5 - No Connection
-6 - Orange = D7
-7 - Purple = D9
-8 - Gray   = GND
+1. Green  = D15
+2. Blue   = D16
+3. No Connection
+4. Yellow = D19
+5. No Connection
+6. Orange = D7
+7. Purple = D9
+8. Gray   = GND
 
 
 ### Right Wheel Header
-1 - Green  = D17
-2 - Blue   = D18
-3 - No Connection
-4 - Yellow = D20
-5 - No Connection
-6 - Orange = D8
-7 - Purple = D10
-8 - Gray   = GND
+1. Green  = D17
+2. Blue   = D18
+3. No Connection
+4. Yellow = D20
+5. No Connection
+6. Orange = D8
+7. Purple = D10
+8. Gray   = GND
