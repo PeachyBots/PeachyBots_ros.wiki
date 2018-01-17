@@ -40,5 +40,5 @@ The motor controller is connected like this:
 4. Yellow = D20
 5. No Connection
 6. Orange = D8
-7. Purple = D10`
-8. Gray   = GND`
+7. Purple = D10
+8. Gray   = GND
